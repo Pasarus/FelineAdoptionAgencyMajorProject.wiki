@@ -1,1 +1,1 @@
-Welcome to the FelineAdoptionAgencyMajorProject wiki!
+This wiki is being used to document the continuous development of this project, it was suggested that I use a blog to keep track of all of my information and process. This wiki will be used in place of that blog.
