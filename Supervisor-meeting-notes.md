@@ -13,3 +13,16 @@ Definition of Requirements:
     - Fosterer - If implemented will hide their personal information before a user has been given permission to see this information (Potentially requiring admin approval)
     - Admin Account - Must Approve cat listings, 2nd App? for admin duties, Proper process must be defined first before being implemented
 - Look for a defined process from adoption charities - Cat Protection as an example
+- Internationalization:
+    - Discussed use of Welsh as a potential other language
+    - Other Latin based languages that read left to right are ideal
+    - Chinese and other right to left languages ruled out
+- Map for locations of centers and fosterers?
+    - Google maps costs and requires a private API key with a chance of leaking information, Actual cost to developer should be nothing as plenty of free credit for a new dev project is given.
+    - Open maps does not cost money ever to my understanding, and I find that it has a Kotlin and Java API
+- Material Design slated as main design guidelines
+- Backend server details discussed, probably SQL based on Room architecture for the app. Maybe Firebase?
+    - Must include evidenced support for migrations
+- Follow up via Vaccinations and cat protection. Support specific cat records.
+- Create a draft project outline by next meeting
+
