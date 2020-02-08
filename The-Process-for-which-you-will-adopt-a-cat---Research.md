@@ -6,6 +6,7 @@ Basic 3 step process:
 - Find a cat - Find a cat tool
 - Meet us - In a branch or centre
 - Collect your cat
+
 _from https://www.cats.org.uk/adopt-a-cat_
 
 I have reason to believe that is not strictly clear on how a cat is adopted with them, as my supervisor, Chris Loftus (cwl@aber.ac.uk) has described the process differently.
@@ -24,6 +25,7 @@ Further information for cats protection:
     - Vaccinations against cat flu and enteritis
     - Neutering where appropriate
     - Four weeks of free Petplan insurance (whichever branch or center you adopt from)
+
 _from https://www.cats.org.uk/adopt-a-cat_
 
 The Website gives more details on the homing process:
@@ -31,11 +33,12 @@ The Website gives more details on the homing process:
 - They'll do a quick 'address check' online to ensure your cat is right for your home. In some instances a home visit is required.
 - Living in rented accommodation? You might need a letter from your Landlord. You can find out more about how to go about this with their Purrfect Landlords campaign.
 - Then fill in some paperwork to reserve your cat, pay your adoption fee and arrange a date to collect your new companion.
+
 _from https://www.cats.org.uk/adopt-a-cat_
 
 Of note is the home visit, the app must allow the admin users to manually pick whether or not to enforce a home visit or not. A standard way of doing that will be useful.
 
-Points for further information:
+Points for further information gathering:
 - What happens on a home visit?
 - Confirm the process for adoption based on homing process
 - How is a decision made in whether a home is suitable?
