@@ -1,3 +1,11 @@
+## Supervisor Meeting 05/02/2020:
+- Review of current state of project outline.
+    - Some improvements suggested with tasks but otherwise seemed up to scratch
+        - Add the mid and final project demo as tasks for the project outline
+- Call Stories a Story
+    - Utilizing the current agile methodology of Scrumban a set of work that can be referred to as a story should be referred to as a story.
+- After discussions with Neil Taylor contact with cat protection over their current process should not require an ethics form however discussion with specific individuals must be conducted after an ethics form has been looked at
+
 ## Supervisor Meeting 29/01/2020:
 Definition of Requirements:
 - Lightweight agile methodologies: Scrumban
