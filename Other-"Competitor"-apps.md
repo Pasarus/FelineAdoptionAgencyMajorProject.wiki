@@ -7,3 +7,8 @@ https://play.google.com/store/apps/details?id=com.SelfappDeveloper.AdoptDog&hl=e
 
 ### Appets - Adopt a pet
 https://play.google.com/store/apps/details?id=co.applist.appets&hl=en
+
+### Pet Adoption UK
+https://play.google.com/store/apps/details?id=uk.co.petadoptionuk.petadoptionuk&hl=en
+
+General pet apps that span multiple agencies is actually quite common, no single agency apps available for Cats protection, RSPCA etc.
