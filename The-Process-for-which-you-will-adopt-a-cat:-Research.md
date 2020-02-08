@@ -1,3 +1,6 @@
+### Using a already present API: https://www.petfinder.com/developers/v2/docs/
+This is a RESTful API which allows for cats, dogs and more to be found from the petfinder database which is updated via local shelters. Problem is, this is a North America thing. Perhaps one for the UK?
+
 ### This is at present being based on the cat protection charity: www.cats.org.uk
 
 If it has to be defined by area I will focus on the Aberystwyth Area, however the App is designed to be agnostic of area so this is something to consider.
