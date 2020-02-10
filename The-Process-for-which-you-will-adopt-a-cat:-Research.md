@@ -43,10 +43,21 @@ Of note is the home visit, the app must allow the admin users to manually pick w
 
 Points for further information gathering:
 - What happens on a home visit?
+
+
 - Confirm the process for adoption based on homing process
+
+
 - How is a decision made in whether a home is suitable?
+
+
 - What is the address check?
+
     - Can this be built into the app?
+
+
 - Who would I contact for permissions to use organization's color theme and brand for the project?
+
+
 - Could I get access to a copy of your current database? Specifically to do with cat's, I do not want user data, just cat's, their locations, and pictures. Cat data including whatever information that is available on their website. **Unlikely but you can't get without asking.** (_Ethical to even ask for?_)
  
