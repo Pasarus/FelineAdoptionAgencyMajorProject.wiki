@@ -1,6 +1,6 @@
 - All Activities, and the app as a whole should be made using [Material Design Guidelines](https://material.io/design/guidelines-overview/)
 - Using the [latest Android Navigation](https://developer.android.com/guide/navigation/navigation-getting-started) library will allow me to integrate correct navigation easily between Activities
-- The home activity should display some stuff _**(Undecided)**_
+- The home activity should display some stuff
     - Cat of the month
     - First 3 saved cats if signed in, if not signed in recommend 3 cats to adopt.
     - If signed in also progress on your adoptions in a recycler view at the top of the page.
