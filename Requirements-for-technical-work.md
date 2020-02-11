@@ -9,10 +9,11 @@
     - Disabled
     - Cat Preferences:
         - Likes kids
-            - Age of kids (Secondary, primary, younger)
+             - Age of kids (Secondary, primary, younger)
         - Families
         - Indoors
-        - Alone cats
+        - Other cats
+        - Dogs
 - Integration UI testing for each concievable workflow on each Activity in the application
 - Use this colour scheme for non-dark versions:
     - Primary: #ff6f00 - Orange
