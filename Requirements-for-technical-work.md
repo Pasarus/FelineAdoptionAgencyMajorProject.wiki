@@ -48,6 +48,7 @@
 - The app should use the icon that has been made for the occasion
 - Integration UI testing for each concievable workflow on each Activity in the application
 - All testing should be done on a seperate "testing" database, no testing should be done on the "live" database, unless manually performed
+- All non-UI activity specific code should have unit tests associated with it.
 - Use this colour scheme for non-dark versions:
     - Primary: #ff6f00 - Orange
     - PrimaryLight: #ffa040 - Lighter Orange
