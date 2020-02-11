@@ -24,7 +24,7 @@
         - Other cats
         - Dogs
     - Allow a cat to be saved
-    - Allow show of interest ("Adopt" button) needs an info icon that when tapped explains what that button does.
+    - Allow show of interest ("Adopt" button) needs an info icon that when tapped explains what that button does. Requires a user to login before process works. Pop up asking a user to login, if not.
 - An activity where you can display any "Saved" cats
 - The home, saved, and cat finder tool should appear on the bottom navigation bar.
 - There should be a Navigation Draw which contains links to multiple activities, including the home, saved, and cat finder tool. Also it should contain a link to standalone activities:
