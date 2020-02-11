@@ -1,3 +1,19 @@
+- An activity that allows a person to find a cat to adopt similar to [Cats Protection's find-a-cat](https://www.cats.org.uk/adopt-a-cat/find-a-cat)
+- Each cat found on the cat finder tool should have it's own popup Activity that displays multiple details:
+    - Age
+    - Sex
+    - Name
+    - Small paragraph with some details about the cat's history (Will contain disability info if present)
+    - Breed
+    - Colour
+    - Disabled
+    - Cat Preferences:
+        - Likes kids
+            - Age of kids
+        - Families
+        - Indoors
+        - Alone cats
+- Integration UI testing for each concievable workflow on each Activity in the application
 - Use this colour scheme for non-dark versions:
     - Primary: #ff6f00 - Orange
     - PrimaryLight: #ffa040 - Lighter Orange
