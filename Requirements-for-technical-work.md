@@ -33,7 +33,11 @@
     - Request to adopt a cat
     - View their status for approval of adoption of a cat
 - The app should rely on a stable database provided by a university hosted container, the code/schema for this database should be seperate from the code for the app, but both should be in the Git Repository alongside documentation
+- The database should be filled with data that has either been gained from [PetfinderAPI](https://www.petfinder.com/developers/) or made up.
+- Any used cat images should be provided with a free to use license, 
+- The app should use the icon that has been made for the occasion
 - Integration UI testing for each concievable workflow on each Activity in the application
+- All testing should be done on a seperate database, no testing should be done on the "Live" database, unless manually performed
 - Use this colour scheme for non-dark versions:
     - Primary: #ff6f00 - Orange
     - PrimaryLight: #ffa040 - Lighter Orange
