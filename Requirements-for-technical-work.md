@@ -32,6 +32,7 @@
     - Sync Data across devices, i.e. their saved cats
     - Request to adopt a cat
     - View their status for approval of adoption of a cat
+- The app should rely on a stable database provided by a university hosted container, the code/schema for this database should be seperate from the code for the app, but both should be in the Git Repository alongside documentation
 - Integration UI testing for each concievable workflow on each Activity in the application
 - Use this colour scheme for non-dark versions:
     - Primary: #ff6f00 - Orange
