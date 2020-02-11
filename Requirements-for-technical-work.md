@@ -9,7 +9,7 @@
     - Disabled
     - Cat Preferences:
         - Likes kids
-            - Age of kids
+            - Age of kids (Secondary, primary, younger)
         - Families
         - Indoors
         - Alone cats
