@@ -1,3 +1,4 @@
+- The home activity should display some stuff _**(Undecided)**_
 - An activity that allows a person to find a cat to adopt similar to [Cats Protection's find-a-cat](https://www.cats.org.uk/adopt-a-cat/find-a-cat)
 - Each cat found on the cat finder tool should have it's own popup Activity that displays multiple details:
     - Age
@@ -14,6 +15,23 @@
         - Indoors
         - Other cats
         - Dogs
+- An activity where you can display any "Saved" cats
+- The home, saved, and cat finder tool should appear on the bottom navigation bar.
+- There should be a Navigation Draw which contains links to multiple activities, including the home, saved, and cat finder tool. Also it should contain a link to standalone activities:
+    - About us
+    - Help & Feedback
+    - Log in (Using OAuth) For administrators and users
+         - This will be replaced with a My Account activity after login
+    - Permissions for any licensed content
+- Administrators accounts should allow people to do specific things to update the backend database for all users.
+    - Add a new cat
+    - Approve someone after a home visit
+    - Fill in the details of a user so they can be approved for adoption based on their email address
+    - Select a cat and reserve it for a user, after form has been filled in
+- User accounts should provide people with the ability to:
+    - Sync Data across devices, i.e. their saved cats
+    - Request to adopt a cat
+    - View their status for approval of adoption of a cat
 - Integration UI testing for each concievable workflow on each Activity in the application
 - Use this colour scheme for non-dark versions:
     - Primary: #ff6f00 - Orange
