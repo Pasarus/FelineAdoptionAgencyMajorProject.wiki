@@ -1,12 +1,19 @@
 - All Activities, and the app as a whole should be made using [Material Design Guidelines](https://material.io/design/guidelines-overview/)
 - The home activity should display some stuff _**(Undecided)**_
-- An activity that allows a person to find a cat to adopt similar to [Cats Protection's find-a-cat](https://www.cats.org.uk/adopt-a-cat/find-a-cat)
+- An activity that allows a person to find a cat to adopt similar to [Cats Protection's find-a-cat](https://www.cats.org.uk/adopt-a-cat/find-a-cat). This should be a list, probably a RecyclerView that has a MaterialCard that allows us to view some basic details and save, basic details include:
+    - Age
+    - Sex
+    - Name
+    - Location
+    - Cat Picture
 - Each cat found on the cat finder tool should have it's own popup Activity that displays multiple details:
+    - Cat Picture
     - Age
     - Sex
     - Name
     - Small paragraph with some details about the cat's history (Will contain disability info if present)
     - Breed
+    - Location
     - Colour
     - Disabled
     - Cat Preferences:
