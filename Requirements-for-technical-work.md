@@ -30,6 +30,7 @@
     - Allow a cat to be saved
     - Allow show of interest ("Adopt" button) needs an info icon that when tapped explains what that button does. Requires a user to login before process works. Pop up asking a user to login, if not.
 - An activity where you can display any "Saved" cats
+- When the adopt button is clicked on a cat, propose a home visit time for an admin to complete.
 - The home, saved, and cat finder tool should appear on the bottom navigation bar.
 - There should be a Navigation Draw which contains links to multiple activities, including the home, saved, and cat finder tool. Also it should contain a link to standalone activities:
     - About us
@@ -40,13 +41,13 @@
 - Administrators accounts should allow people to do specific things to update the backend database for all users.
     - Add a new cat
     - Approve someone after a home visit
+    - Approve home visit
     - Fill in the details of a user so they can be approved for adoption based on their email address
-    - Select a cat and reserve it for a user, after form has been filled in
 - User accounts should provide people with the ability to:
     - Sync Data across devices, i.e. their saved cats
     - Request to adopt a cat
     - View their status for approval of adoption of a cat
-- The app should rely on a stable database provided by a university hosted container, the code/schema for this database should be seperate from the code for the app, but both should be in the Git Repository alongside documentation
+- The app should rely on a stable database provided by a university hosted container, the code/schema for this database should be seperate from the code for the app, but both should be in the Git Repository alongside documentation. Security of the "User" and "Admin" data is crucial.
 - The database should be filled with data that has either been gained from [PetfinderAPI](https://www.petfinder.com/developers) or made up.
 - Any used cat images should be provided with a free to use license clearly visible if required, use of the [Request Kittens API](https://www.programmableweb.com/api/request-kittens) may be useful here.
 - The app should use the icon that has been made for the occasion
