@@ -38,6 +38,8 @@
     - Log in (Using OAuth) For administrators and users
          - This will be replaced with a My Account activity after login
     - Permissions for any licensed content
+    - Settings
+- Toolbar, containing buttons to access the NavigationDraw, settings and up button.
 - Administrators accounts should allow people to do specific things to update the backend database for all users.
     - Add a new cat
     - Approve someone after a home visit
