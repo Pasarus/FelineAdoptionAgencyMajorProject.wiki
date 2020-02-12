@@ -66,5 +66,7 @@
     - PrimaryLight: #6d6d6d - Lighter Dark Grey
     - PrimaryDark: #1b1b1b - Darker Dark Grey
     - PrimaryText: #ffffff - White
+- Using the icons from [@Templarian](https://twitter.com/Templarian):
+    - Cat Icon https://materialdesignicons.com/icon/cat
 
 _Colour scheme made using [material.io](https://material.io/resources/color/#!/?view.left=0&view.right=0&primary.color=FF6F00&secondary.color=424242&primary.text.color=000000&secondary.text.color=ffffff)_
