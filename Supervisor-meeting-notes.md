@@ -5,6 +5,8 @@
 - Added the idea of a UML component diagram.
 - Discussed plan for Sprint 2
 - Discussed distinguishing between user stories and technical issues. Specifically this is useful in the report.
+- Discussed use of Spring
+- Featured cat vs Cat of the month on home activity
 
 ## Supervisor Meeting 05/02/2020:
 - Review of current state of project outline.
