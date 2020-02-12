@@ -1,3 +1,11 @@
+## Supervisor Meeting 12/02/2020:
+- Reviewed the Project outline's release version:
+    - Great but when transferring to project report, add mid project demo and final demo as explicit deliverables, and also deliverables should be given in a list.
+- Discussed prototyping
+- Added the idea of a UML component diagram.
+- Discussed plan for Sprint 2
+- Discussed distinguishing between user stories and technical issues. Specifically this is useful in the report.
+
 ## Supervisor Meeting 05/02/2020:
 - Review of current state of project outline.
     - Some improvements suggested with tasks but otherwise seemed up to scratch
