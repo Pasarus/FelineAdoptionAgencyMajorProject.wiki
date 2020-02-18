@@ -50,6 +50,7 @@
     - Request to adopt a cat
     - View their status for approval of adoption of a cat
 - The app should rely on a stable database provided by a university hosted container, the code/schema for this database should be seperate from the code for the app, but both should be in the Git Repository alongside documentation. Security of the "User" and "Admin" data is crucial.
+    - This database should be provided by a RESTful API from a container, using Python Flask.
 - The database should be filled with data that has either been gained from [PetfinderAPI](https://www.petfinder.com/developers) or made up.
 - Any used cat images should be provided with a free to use license clearly visible if required, use of the [Request Kittens API](https://www.programmableweb.com/api/request-kittens) may be useful here.
 - The app should use the icon that has been made for the occasion
