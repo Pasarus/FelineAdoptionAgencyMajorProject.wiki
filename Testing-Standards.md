@@ -4,4 +4,4 @@ All committed code must contain it's relevant tests. Because this project will n
 
 - Unit tests should be written with the aim to cover most branches of code execution, maximizing test coverage to time spent testing needs to be taken into account, a minimum coverage of 80% of none UI code should be tested.
 
-- Acceptance tests should be drafted in a none developer friendly manner.
+- Acceptance tests should be drafted in a customer friendly manner.
