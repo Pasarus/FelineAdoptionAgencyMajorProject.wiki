@@ -1,3 +1,12 @@
+## Supervisor Meeting 19/02/2020:
+- Reviewed progress of the completed prototype
+- Reviewed the Testing standards that were drafted
+- Reviewed the Coding standards that were drafted
+- UML Component Diagram was completed and reviewed
+- Sprint 3 is progressing faster than expected, some issues are needed to be created and the Icebox has been created.
+- Discussed expected actual application availability by next weeks meeting and at the end of Sprint 2.
+    - This means that Scrumban tenet that was failed during the first sprint to provide useful software, will be possibly met in Sprint 2.
+
 ## Supervisor Meeting 12/02/2020:
 - Reviewed the Project outline's release version:
     - Great but when transferring to project report, add mid project demo and final demo as explicit deliverables, and also deliverables should be given in a list.
