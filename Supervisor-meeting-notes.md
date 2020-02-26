@@ -1,3 +1,14 @@
+## Supervisor Meeting 26/02/2020:
+- Work on Login for next week, including Python Flask back end. Including Token Authentication
+- Request Container for back end
+- Ethics form
+    - With regards to User Feedback and Testing
+    - Ensure use of Fake data for Name, Address, and Phone number inside of accounts.
+- Still need Acceptance Tests with Associated Stories
+    - Generate 1 Epic with many stories
+- Review potential for Firebase
+    - Backend with Flask vs Firebase
+
 ## Supervisor Meeting 19/02/2020:
 - Reviewed progress of the completed prototype
 - Reviewed the Testing standards that were drafted
