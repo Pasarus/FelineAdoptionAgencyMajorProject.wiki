@@ -1,3 +1,8 @@
+## Sprint 4 (12/03/2020 - 25/03/2020) Retrospective:
+This sprint was quite successful, a large amount of work was completed. Unfortunately, not all work was able to be completed on time, due to current global circumstances with the ongoing COVID-19 pandemic, I was forced to reduce time spent working in favour of arranging for family and personal food and supplies as well as ensuring the home was ready for many people working from home.
+
+With all that said, I was able to produce a piece of software with some significant use to the user. The product is now heavily featured in comparison to previous sprints and certainly feels more "finished", however there is still some ways to go so I am ramping up efforts to complete the work by the end of sprint 5.
+
 ## Sprint 3 (27/02/2020 - 11/03/2020) Retrospective:
 Sprint 3 was completed on time and all objectives were not strictly met. This is due to other work commitments, as such I will attempt to incorporate other work commitments into this project's plan and thus allow me to plan out my work more effectively.
 
