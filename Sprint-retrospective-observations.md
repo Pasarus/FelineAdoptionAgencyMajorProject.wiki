@@ -1,3 +1,8 @@
+## Sprint 6 (09/04/2020 - 22/04/2020) Retrospective:
+This is the final sprint that has been completed for this project, as no more engineering work will be completed for this project. The final bugs have been fixed before the report is written, some may be completed after to ensure that the final demonstration goes to plan. The Sprint 6 Kanban board is going to be continued for the remainder of the project. 
+
+This sprint a few bug fixes were completed and quite a few things were set up properly for the report. The Report has been the absolute focus of almost all work time during this sprint, and 2 chapters have been close to completion, with another chapter being started. I am on track to finish the report on time but more time could be spent focused on it in future so I will endeavour to do so.
+
 ## Sprint 5 (26/03/2020 - 08/04/2020) Retrospective:
 Sprint 5 was the sprinting sprint, where a large portion of work was completed in a shorter amount of time than previous, this was in an effort to keep up with my overall goals in light of the recent global pandemic, and my life being upheaved. In this time I managed to complete almost double the amount of work normally completed in this time frame, this was achieved by working more hours than is healthy and is in violation of the agile principles. Due to the nature of the project having a hard deadline, I found it made most sense to have a cram near a soft deadline, then just not have a finished product.
 
